@@ -1,5 +1,5 @@
 import math
-from typing import *
+from typing import * # type: ignore
 
 # Note: this is a higher-order function, since it takes a function as input (f is a Callable)
 # Note: type hints can be checked via tool `mypy`
